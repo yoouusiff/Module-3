@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>My Profile</title>
+</head>
+
+<body>
+    <header>
+        <h1 id="heading">My Profile</h1>
+        <nav>
+            <a href="#about-me">About Me</a>
+            <a href="#subjects">Subjects</a>
+            <a href="#my-interests">My Interests</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <section id="about-me" class="section">
+                <h2>About Me</h2>
+                <p>My name is yousif and I am in year 12</p>
+                <button id="change-heading-button">Change Heading</button>
+                <br><br>
+                <form id="name-form">
+                    <label for="heading-input">Guess my name:</label>
+                    <input type="text" id="heading-input" placeholder="What do you think my name is?">
+
+                    <p id="heading-feedback" style="color: grey; font-size: 14px; padding: 0; margin: 0;">Enter a name
+                    </p>
+                </form>
+            </section>
+
+            <section id="subjects" class="section">
+                <h2>My Subjects</h2>
+                <ul>
+                    <li>English</li>
+                    <li>Math</li>
+                    <li>Software Engineering</li>
+                    <li>Construction</li>
+                    <li>Arabic</li>
+                </ul>
+
+                <h3>Order from easiest to hardest</h3>
+                <table>
+                    <tr id="table-header">
+                        <th>Subject</th>
+                        <th>Difficulty</th>
+                    </tr>
+                    <tr>
+                        <td>English</td>
+                        <td>Easy</td>
+                    </tr>
+                    <tr>
+                        <td>Math</td>
+                        <td>Medium</td>
+                    </tr>
+                    <tr>
+                        <td>Software Engineering</td>
+                        <td>Hard</td>
+                    </tr>
+                    <tr>
+                        <td>Construction</td>
+                        <td>Hard</td>
+                    </tr>
+                    <tr>
+                        <td>Arabic</td>
+                        <td>Hardest</td>
+                    </tr>
+                </table>
+            </section>
+        </div>
+        <section id="my-interests" class="section">
+            <h2>My Interests</h2>
+            <h3>Game Development</h3>
+            <img src="https://www.cgspectrum.com/hs-fs/hubfs/CGSpectrum_November2019%20Theme/images/game-design-course-level-design-theory1-1.jpg?width=800&height=385&name=game-design-course-level-design-theory1-1.jpg"
+                alt="A game development editor used for level design">
+            <p>Game development is one of my favorite hobbies as it allows me to combine creativity with
+                problem-solving.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <a href="https://edusellers.com.au/">Some learning resources</a>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
